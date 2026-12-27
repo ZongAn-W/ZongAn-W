@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Haotian Wang — Planetary atmospheres, AI4Science, thoughtful interfaces">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060913"/>
+      <stop offset="0.55" stop-color="#0b1626"/>
+      <stop offset="1" stop-color="#0f2238"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="0.80" cy="0.48" r="0.52">
+      <stop offset="0" stop-color="#ff8a4c" stop-opacity="0.34"/>
+      <stop offset="0.45" stop-color="#ff8a4c" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ff8a4c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolGlow" cx="0.10" cy="0.15" r="0.62">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#38bdf8" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mars" x1="0.1" y1="0.05" x2="0.9" y2="0.95">
+      <stop offset="0" stop-color="#ffd9b0"/>
+      <stop offset="0.32" stop-color="#ff9255"/>
+      <stop offset="0.72" stop-color="#c2410c"/>
+      <stop offset="1" stop-color="#4a1406"/>
+    </linearGradient>
+    <radialGradient id="shade" cx="0.33" cy="0.28" r="0.95">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="0.38" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.62"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#9bd8ff"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#ff8a4c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff8a4c" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="planetClip">
+      <circle cx="930" cy="150" r="76"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#warmGlow)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#coolGlow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="22" fill="none" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- stars -->
+  <g fill="#e2e8f0">
+    <circle cx="512" cy="52" r="1.6" opacity="0.8"/>
+    <circle cx="590" cy="30" r="1.1" opacity="0.55"/>
+    <circle cx="668" cy="76" r="1.9" opacity="0.9"/>
+    <circle cx="742" cy="44" r="1.2" opacity="0.6"/>
+    <circle cx="800" cy="96" r="1.5" opacity="0.7"/>
+    <circle cx="636" cy="138" r="1.1" opacity="0.45"/>
+    <circle cx="712" cy="190" r="1.4" opacity="0.55"/>
+    <circle cx="780" cy="238" r="1.7" opacity="0.65"/>
+    <circle cx="565" cy="252" r="1.2" opacity="0.4"/>
+    <circle cx="668" cy="270" r="1.5" opacity="0.5"/>
+    <circle cx="1052" cy="62" r="1.8" opacity="0.85"/>
+    <circle cx="1128" cy="228" r="1.4" opacity="0.65"/>
+    <circle cx="1075" cy="262" r="1.1" opacity="0.5"/>
+    <circle cx="1150" cy="112" r="1.2" opacity="0.5"/>
+    <circle cx="870" cy="262" r="1.3" opacity="0.55"/>
+    <circle cx="858" cy="40" r="1.1" opacity="0.5"/>
+    <circle cx="985" cy="26" r="1.6" opacity="0.7"/>
+    <circle cx="1142" cy="160" r="1.0" opacity="0.45"/>
+    <circle cx="60" cy="54" r="1.2" opacity="0.35"/>
+    <circle cx="480" cy="272" r="1.0" opacity="0.35"/>
+  </g>
+  <g fill="#ffb27a">
+    <circle cx="1040" cy="102" r="1.9" opacity="0.8"/>
+    <circle cx="882" cy="112" r="1.5" opacity="0.65"/>
+    <circle cx="1105" cy="70" r="1.3" opacity="0.55"/>
+  </g>
+
+  <!-- orbital rings -->
+  <g transform="translate(930 150) rotate(-18)" fill="none">
+    <ellipse cx="0" cy="0" rx="132" ry="38" stroke="#9bd8ff" stroke-opacity="0.42" stroke-width="1.4"/>
+    <ellipse cx="0" cy="0" rx="176" ry="54" stroke="#ffb27a" stroke-opacity="0.30" stroke-width="1.2" stroke-dasharray="3 7"/>
+    <circle cx="126" cy="-8" r="3.6" fill="#9bd8ff" fill-opacity="0.9" stroke="none"/>
+    <circle cx="-160" cy="24" r="2.8" fill="#ffb27a" fill-opacity="0.85" stroke="none"/>
+  </g>
+
+  <!-- planet -->
+  <circle cx="930" cy="150" r="92" fill="#ff8a4c" opacity="0.14"/>
+  <circle cx="930" cy="150" r="76" fill="url(#mars)"/>
+  <g clip-path="url(#planetClip)">
+    <path d="M852 126 C 890 110, 950 146, 1010 122" fill="none" stroke="#7c2d12" stroke-opacity="0.35" stroke-width="9" stroke-linecap="round"/>
+    <path d="M858 172 C 902 186, 962 162, 1006 178" fill="none" stroke="#7c2d12" stroke-opacity="0.26" stroke-width="7" stroke-linecap="round"/>
+    <path d="M880 206 C 920 214, 962 202, 996 208" fill="none" stroke="#ffe0c2" stroke-opacity="0.16" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="904" cy="116" rx="22" ry="9" fill="#fff" opacity="0.16" transform="rotate(-22 904 116)"/>
+    <circle cx="930" cy="150" r="76" fill="url(#shade)"/>
+  </g>
+
+  <!-- text block -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="72" y="96" fill="#7dd3fc" font-size="15" font-weight="600" letter-spacing="5">HELLO, I'M</text>
+    <text x="70" y="164" fill="url(#title)" font-size="66" font-weight="800" letter-spacing="0.5">Haotian Wang</text>
+    <rect x="72" y="186" width="460" height="2" rx="1" fill="url(#line)"/>
+    <text x="72" y="224" fill="#cbd5e1" font-size="20" font-weight="400" letter-spacing="0.2">Planetary atmospheres · AI4Science · Thoughtful interfaces</text>
+    <text x="72" y="262" fill="#64748b" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" letter-spacing="1">github.com/ZongAn-W   ·   feelcurve.com</text>
+  </g>
+</svg>
