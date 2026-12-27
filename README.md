@@ -1,39 +1,41 @@
 <img src="./assets/banner.jpg" width="100%" alt="Haotian Wang — Spatiotemporal neural networks" />
 
-I study how neural networks learn spatial patterns and how those patterns evolve over time. I also build tools for comparing models and designing interactions.
+<p align="center"><strong>English</strong> · <a href="https://github.com/ZongAn-W/ZongAn-W/blob/main/README.zh-CN.md">简体中文</a></p>
 
-## 时空神经网络研究
+I study how neural networks learn spatial patterns and track how they change over time. I also build tools for comparing models and experimenting with motion in user interfaces.
 
-我关注多步预测中的一个问题：地形这样固定的空间信息，和季节这样随时间变化的条件，怎样共同影响模型对未来的判断？
+## Spatiotemporal neural networks
 
-**[共享条件门控（SCG）](https://github.com/ZongAn-W/mars-ozone-forecasting)** 我在 SimVP 的空间编码后、时序模块之间和空间解码前复用同一组门控参数，用地形和太阳黄经提供条件信息。在火星臭氧实验中，模型根据过去 20 步的大气数据预测未来 20 步的臭氧分布。
+How can a model use both fixed features like terrain and changing conditions like the seasons to forecast several steps ahead?
 
-[准备数据](https://github.com/ZongAn-W/mars-ozone-forecasting#data) · [训练与评估](https://github.com/ZongAn-W/mars-ozone-forecasting#run)
+**[Shared Conditional Gating (SCG)](https://github.com/ZongAn-W/mars-ozone-forecasting)** I use the same gate at three points in SimVP — after spatial encoding, between temporal blocks, and before spatial decoding. The gate uses elevation and solar longitude to account for terrain and season. In my Mars ozone experiment, the model uses 20 time steps of atmospheric data to predict ozone maps for the next 20.
 
-**[AstraAtmos](https://github.com/ZongAn-W/AstraAtmos)** 我用 Python 和 React 搭建了一个大气预测实验平台。可以接入自己的模型，用历史数据对比预测结果，也可以在三维地图上选一个位置，查看当地大气变量随时间变化的曲线。
+[Prepare the data](https://github.com/ZongAn-W/mars-ozone-forecasting#data) · [Train and evaluate](https://github.com/ZongAn-W/mars-ozone-forecasting#run)
 
-[接入自己的模型](https://github.com/ZongAn-W/AstraAtmos/blob/main/docs/uploaded-model-training.md) · [部署指南](https://github.com/ZongAn-W/AstraAtmos/blob/main/scripts/deploy/README_DEPLOY_CN.md)
+**[AstraAtmos](https://github.com/ZongAn-W/AstraAtmos)** I built this atmospheric forecasting platform with Python and React. You can test your own model against historical data, compare forecasts, or pick a point on a 3D globe to see how local conditions change over time.
 
-## 交互设计
+[Add a model](https://github.com/ZongAn-W/AstraAtmos/blob/main/docs/uploaded-model-training.md) · [Linux setup (Chinese)](https://github.com/ZongAn-W/AstraAtmos/blob/main/scripts/deploy/README_DEPLOY_CN.md)
 
-**[FeelCurve · 手感](https://feelcurve.com/)** 指针离按钮多近，按钮才开始跟随？拖动滑块调整磁场半径和弹簧阻尼，实时预览动效，再复制带有这些参数的 AI 提示词。支持 React、Vue、原生 JavaScript 和 GSAP。
+## Interaction design
 
-[试玩磁吸按钮](https://feelcurve.com/effects/magnetic-button) · [浏览全部动效](https://feelcurve.com/#effects) · [查看源码](https://github.com/ZongAn-W/FeelCurve)
+**[FeelCurve](https://feelcurve.com/)** How close should the pointer get before a button starts following it? Adjust the magnetic radius and spring damping, feel the difference, then copy an AI prompt with your exact settings for React, Vue, vanilla JavaScript, or GSAP.
+
+[Try the button](https://feelcurve.com/effects/magnetic-button) · [All effects](https://feelcurve.com/#effects) · [Source](https://github.com/ZongAn-W/FeelCurve)
 
 <details>
-<summary><strong>其他作品与早期研究</strong></summary>
+<summary><strong>Other projects and earlier research</strong></summary>
 
-- [Yantu · 不白学](https://github.com/ZongAn-W/Yantu) 根据每天实际投入的时间，调整接下来的学习计划。
-- [DeskTopPet](https://github.com/ZongAn-W/DeskTopPet) 一只会在多块屏幕间散步的 Windows 桌面宠物，支持对话和长期记忆。
-- [AAbird](https://github.com/ZongAn-W/AAbird) 用 eBird 观测记录和环境数据，预测上海留鸟的适宜栖息地。
-- [AAOZONE](https://github.com/ZongAn-W/AAOZONE) 和 [CSG](https://github.com/ZongAn-W/CSG) 时空预测与条件门控的早期实验。
-- [AAWIFI](https://github.com/ZongAn-W/AAWIFI) 用 WiFi 信道状态信息做感知实验，包含仪表盘和嵌入式部署代码。
+- [Yantu](https://github.com/ZongAn-W/Yantu) adjusts your study plan based on the time you actually spend learning each day.
+- [DeskTopPet](https://github.com/ZongAn-W/DeskTopPet) is a Windows companion that walks across monitors, chats, and remembers past conversations.
+- [AAbird](https://github.com/ZongAn-W/AAbird) maps suitable habitats for resident birds in Shanghai using eBird observations and environmental data.
+- [AAOZONE](https://github.com/ZongAn-W/AAOZONE) and [CSG](https://github.com/ZongAn-W/CSG) contain my early experiments with spatiotemporal forecasting and conditional gating.
+- [AAWIFI](https://github.com/ZongAn-W/AAWIFI) explores sensing with Wi-Fi channel state information, with a dashboard and embedded deployment code.
 
 </details>
 
 <details>
-<summary><strong>GitHub 统计与常用语言</strong></summary>
+<summary><strong>GitHub stats and most-used languages</strong></summary>
 
-<img src="./assets/stats.svg" width="100%" alt="公开仓库数、收到的星标、关注者和常用编程语言，每日自动更新" />
+<img src="./assets/stats.svg" width="100%" alt="Public repositories, stars, followers, and most-used languages, updated daily" />
 
 </details>
