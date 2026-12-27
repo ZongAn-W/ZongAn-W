@@ -25,14 +25,14 @@
     <text x="312" y="132" fill="#ffffff" font-size="46" font-weight="800">0</text><text x="312" y="162" fill="#94a3b8" font-size="14">Followers</text>
     <line x1="466" y1="44" x2="466" y2="196" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1.5"/>
     <text x="516" y="55" fill="#7dd3fc" font-size="14" font-weight="600" letter-spacing="4">MOST USED LANGUAGES</text>
-    <rect x="516.00" y="96" width="258.86" height="16" rx="4" fill="#3572A5"/>
-    <rect x="777.86" y="96" width="113.71" height="16" rx="4" fill="#F1E05A"/>
-    <rect x="894.57" y="96" width="88.46" height="16" rx="4" fill="#3178C6"/>
-    <rect x="986.03" y="96" width="69.84" height="16" rx="4" fill="#00B4AB"/>
-    <rect x="1058.87" y="96" width="22.39" height="16" rx="4" fill="#E34C26"/>
-    <rect x="1084.26" y="96" width="49.74" height="16" rx="4" fill="#F472B6"/>
-    <circle cx="522.0" cy="147" r="5" fill="#3572A5"/><text x="536.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">Python</text><text x="602.0" y="152" fill="#7b8ba3" font-size="13">42.9%</text>
-    <circle cx="728.0" cy="147" r="5" fill="#F1E05A"/><text x="742.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">JavaScript</text><text x="844.0" y="152" fill="#7b8ba3" font-size="13">18.9%</text>
+    <rect x="516.00" y="96" width="259.00" height="16" rx="4" fill="#3572A5"/>
+    <rect x="778.00" y="96" width="113.66" height="16" rx="4" fill="#F1E05A"/>
+    <rect x="894.67" y="96" width="88.42" height="16" rx="4" fill="#3178C6"/>
+    <rect x="986.09" y="96" width="69.81" height="16" rx="4" fill="#00B4AB"/>
+    <rect x="1058.90" y="96" width="22.38" height="16" rx="4" fill="#E34C26"/>
+    <rect x="1084.28" y="96" width="49.72" height="16" rx="4" fill="#F472B6"/>
+    <circle cx="522.0" cy="147" r="5" fill="#3572A5"/><text x="536.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">Python</text><text x="602.0" y="152" fill="#7b8ba3" font-size="13">43.0%</text>
+    <circle cx="728.0" cy="147" r="5" fill="#F1E05A"/><text x="742.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">JavaScript</text><text x="844.0" y="152" fill="#7b8ba3" font-size="13">18.8%</text>
     <circle cx="934.0" cy="147" r="5" fill="#3178C6"/><text x="948.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">TypeScript</text><text x="1050.0" y="152" fill="#7b8ba3" font-size="13">14.7%</text>
     <circle cx="522.0" cy="181" r="5" fill="#00B4AB"/><text x="536.0" y="186" fill="#e2e8f0" font-size="15" font-weight="600">Dart</text><text x="584.0" y="186" fill="#7b8ba3" font-size="13">11.6%</text>
     <circle cx="728.0" cy="181" r="5" fill="#E34C26"/><text x="742.0" y="186" fill="#e2e8f0" font-size="15" font-weight="600">HTML</text><text x="790.0" y="186" fill="#7b8ba3" font-size="13">3.7%</text>
