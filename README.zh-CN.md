@@ -8,9 +8,7 @@
 
 我关注多步预测中的一个问题：地形这样固定的空间信息，和季节这样随时间变化的条件，怎样共同影响模型对未来的判断？
 
-**[共享条件门控（SCG）](https://github.com/ZongAn-W/mars-ozone-forecasting)** 我在 SimVP 的空间编码后、时序模块之间和空间解码前复用同一组门控参数，用地形和太阳黄经提供条件信息。在火星臭氧实验中，模型根据过去 20 步的大气数据预测未来 20 步的臭氧分布。
-
-[准备数据](https://github.com/ZongAn-W/mars-ozone-forecasting#data) · [训练与评估](https://github.com/ZongAn-W/mars-ozone-forecasting#run)
+**共享条件门控（SCG）** 我在 SimVP 的空间编码后、时序模块之间和空间解码前复用同一组门控参数，用地形和太阳黄经提供条件信息。在火星臭氧实验中，模型根据过去 20 步的大气数据预测未来 20 步的臭氧分布。
 
 **[AstraAtmos](https://github.com/ZongAn-W/AstraAtmos)** 我用 Python 和 React 搭建了一个大气预测实验平台。可以接入自己的模型，用历史数据对比预测结果，也可以在三维地图上选一个位置，查看当地大气变量随时间变化的曲线。
 
