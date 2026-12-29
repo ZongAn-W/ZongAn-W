@@ -8,9 +8,7 @@ I study how neural networks learn spatial patterns and track how they change ove
 
 How can a model use both fixed features like terrain and changing conditions like the seasons to forecast several steps ahead?
 
-**[Shared Conditional Gating (SCG)](https://github.com/ZongAn-W/mars-ozone-forecasting)** I use the same gate at three points in SimVP — after spatial encoding, between temporal blocks, and before spatial decoding. The gate uses elevation and solar longitude to account for terrain and season. In my Mars ozone experiment, the model uses 20 time steps of atmospheric data to predict ozone maps for the next 20.
-
-[Prepare the data](https://github.com/ZongAn-W/mars-ozone-forecasting#data) · [Train and evaluate](https://github.com/ZongAn-W/mars-ozone-forecasting#run)
+**Shared Conditional Gating (SCG)** I use the same gate at three points in SimVP — after spatial encoding, between temporal blocks, and before spatial decoding. The gate uses elevation and solar longitude to account for terrain and season. In my Mars ozone experiment, the model uses 20 time steps of atmospheric data to predict ozone maps for the next 20.
 
 **[AstraAtmos](https://github.com/ZongAn-W/AstraAtmos)** I built this atmospheric forecasting platform with Python and React. You can test your own model against historical data, compare forecasts, or pick a point on a 3D globe to see how local conditions change over time.
 
