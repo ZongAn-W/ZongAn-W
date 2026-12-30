@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="GitHub stats: 10 public repositories, 11 stars, 0 followers">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="GitHub stats: 10 public repositories, 12 stars, 0 followers">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#060913"/>
@@ -21,22 +21,22 @@
   <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
     <text x="56" y="55" fill="#7dd3fc" font-size="14" font-weight="600" letter-spacing="4">BY THE NUMBERS</text>
     <text x="56" y="132" fill="#ffffff" font-size="46" font-weight="800">10</text><text x="56" y="162" fill="#94a3b8" font-size="14">Public repositories</text>
-    <text x="188" y="132" fill="#ffffff" font-size="46" font-weight="800">11</text><text x="188" y="162" fill="#94a3b8" font-size="14">Stars earned</text>
+    <text x="188" y="132" fill="#ffffff" font-size="46" font-weight="800">12</text><text x="188" y="162" fill="#94a3b8" font-size="14">Stars earned</text>
     <text x="312" y="132" fill="#ffffff" font-size="46" font-weight="800">0</text><text x="312" y="162" fill="#94a3b8" font-size="14">Followers</text>
     <line x1="466" y1="44" x2="466" y2="196" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1.5"/>
     <text x="516" y="55" fill="#7dd3fc" font-size="14" font-weight="600" letter-spacing="4">MOST USED LANGUAGES</text>
-    <rect x="516.00" y="96" width="223.20" height="16" rx="4" fill="#3572A5"/>
-    <rect x="742.20" y="96" width="139.82" height="16" rx="4" fill="#F1E05A"/>
-    <rect x="885.03" y="96" width="108.68" height="16" rx="4" fill="#3178C6"/>
-    <rect x="996.71" y="96" width="59.65" height="16" rx="4" fill="#00B4AB"/>
-    <rect x="1059.36" y="96" width="21.99" height="16" rx="4" fill="#563D7C"/>
-    <rect x="1084.35" y="96" width="49.65" height="16" rx="4" fill="#F472B6"/>
-    <circle cx="522.0" cy="147" r="5" fill="#3572A5"/><text x="536.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">Python</text><text x="602.0" y="152" fill="#7b8ba3" font-size="13">37.0%</text>
-    <circle cx="728.0" cy="147" r="5" fill="#F1E05A"/><text x="742.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">JavaScript</text><text x="844.0" y="152" fill="#7b8ba3" font-size="13">23.2%</text>
-    <circle cx="934.0" cy="147" r="5" fill="#3178C6"/><text x="948.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">TypeScript</text><text x="1050.0" y="152" fill="#7b8ba3" font-size="13">18.0%</text>
-    <circle cx="522.0" cy="181" r="5" fill="#00B4AB"/><text x="536.0" y="186" fill="#e2e8f0" font-size="15" font-weight="600">Dart</text><text x="584.0" y="186" fill="#7b8ba3" font-size="13">9.9%</text>
-    <circle cx="728.0" cy="181" r="5" fill="#563D7C"/><text x="742.0" y="186" fill="#e2e8f0" font-size="15" font-weight="600">CSS</text><text x="781.0" y="186" fill="#7b8ba3" font-size="13">3.6%</text>
-    <circle cx="934.0" cy="181" r="5" fill="#F472B6"/><text x="948.0" y="186" fill="#e2e8f0" font-size="15" font-weight="600">Other</text><text x="1005.0" y="186" fill="#7b8ba3" font-size="13">8.2%</text>
-    <text x="1134" y="212" fill="#52627a" font-size="12" text-anchor="end">updated 2026-12-29 · by code bytes</text>
+    <rect x="516.00" y="96" width="208.54" height="16" rx="4" fill="#3572A5"/>
+    <rect x="727.54" y="96" width="137.06" height="16" rx="4" fill="#3178C6"/>
+    <rect x="867.60" y="96" width="134.06" height="16" rx="4" fill="#F1E05A"/>
+    <rect x="1004.66" y="96" width="55.71" height="16" rx="4" fill="#00B4AB"/>
+    <rect x="1063.37" y="96" width="20.93" height="16" rx="4" fill="#563D7C"/>
+    <rect x="1087.30" y="96" width="46.70" height="16" rx="4" fill="#F472B6"/>
+    <circle cx="522.0" cy="147" r="5" fill="#3572A5"/><text x="536.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">Python</text><text x="602.0" y="152" fill="#7b8ba3" font-size="13">34.6%</text>
+    <circle cx="728.0" cy="147" r="5" fill="#3178C6"/><text x="742.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">TypeScript</text><text x="844.0" y="152" fill="#7b8ba3" font-size="13">22.7%</text>
+    <circle cx="934.0" cy="147" r="5" fill="#F1E05A"/><text x="948.0" y="152" fill="#e2e8f0" font-size="15" font-weight="600">JavaScript</text><text x="1050.0" y="152" fill="#7b8ba3" font-size="13">22.2%</text>
+    <circle cx="522.0" cy="181" r="5" fill="#00B4AB"/><text x="536.0" y="186" fill="#e2e8f0" font-size="15" font-weight="600">Dart</text><text x="584.0" y="186" fill="#7b8ba3" font-size="13">9.2%</text>
+    <circle cx="728.0" cy="181" r="5" fill="#563D7C"/><text x="742.0" y="186" fill="#e2e8f0" font-size="15" font-weight="600">CSS</text><text x="781.0" y="186" fill="#7b8ba3" font-size="13">3.5%</text>
+    <circle cx="934.0" cy="181" r="5" fill="#F472B6"/><text x="948.0" y="186" fill="#e2e8f0" font-size="15" font-weight="600">Other</text><text x="1005.0" y="186" fill="#7b8ba3" font-size="13">7.7%</text>
+    <text x="1134" y="212" fill="#52627a" font-size="12" text-anchor="end">updated 2026-12-30 · by code bytes</text>
   </g>
 </svg>
